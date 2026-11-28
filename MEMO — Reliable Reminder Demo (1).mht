@@ -1,0 +1,201 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://memo-reminder-67d35.web.app/?utm_source=chatgpt.com
+Subject: =?utf-8?Q?MEMO=20=E2=80=94=20Reliable=20Reminder=20Demo?=
+Date: Sat, 28 Nov 2026 08:46:02 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--UhkfF310F8YaFu7XpOEep3W5NL1qOrunueycsj9QQr----"
+
+
+------MultipartBoundary--UhkfF310F8YaFu7XpOEep3W5NL1qOrunueycsj9QQr----
+Content-Type: text/html
+Content-ID: <frame-EF94986602C0D71DB76A3047F9004A5A@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://memo-reminder-67d35.web.app/?utm_source=chatgpt.com
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-5500ada9-c57d-471e-9c1c-dd0f5c7c24f3@mhtml.blink" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d1d">
+<title>MEMO — Reliable Reminder Demo</title>
+
+</head>
+<body>
+<main>
+<header class="top"><div class="brand"><div class="logo">M</div> MEMO</div><div class="chip">SMART VOICE REMINDERS</div></header>
+<section class="hero">
+<div class="eyebrow">YOUR PERSONAL REMINDER ASSISTANT</div>
+<h1>MEMO remembers<br><span style="color:var(--cyan)">right on time.</span></h1>
+<p>Set a reminder and keep this page open with your phone awake. MEMO checks the clock frequently and speaks when the scheduled time arrives.</p>
+<div class="clock" id="clock">2:16:02 pm</div><div class="date-now" id="today">Saturday, 28 November 2026</div>
+</section>
+<section class="grid">
+<div class="card">
+<h2 id="createH">Create a reminder</h2><p class="muted">Speak naturally or enter the date and time below.</p>
+<div class="microw"><div class="micicon">🎙️</div><div><button class="btn" id="listen">🎙️ Start voice input</button><div class="small" id="micstatus">Microphone starts only when you tap.</div></div></div>
+<div class="heard" id="heard">Your recognized speech will appear here.</div>
+<label class="muted" id="lblTask" for="task">Reminder message</label><input class="field" id="task" placeholder="e.g. Complete my assignment">
+<div class="row"><div><label class="muted" id="lblDate" for="date">Date</label><input class="field" id="date" type="date"></div><div><label class="muted" id="lblTime" for="time">Exact time</label><input class="field" id="time" type="time" step="1"></div></div>
+<div class="row"><button class="btn" id="save">Save reminder</button><button class="btn2" id="test">Test spoken alert</button></div>
+<div class="status " id="status" role="status">First, tap “Enable sound” so your browser allows MEMO to speak.</div>
+<button class="btn2" id="sound" style="margin-top:10px">Enable sound</button>
+<div class="voice-settings">
+  <h3 id="studioH">MEMO voice studio</h3>
+  <div class="muted">Choose a voice type first, then choose a noticeably different speaking style.</div>
+  <div class="range-line"><label>Voice type</label><span id="voiceTypeLabel">Female</span></div>
+  <label class="muted" id="remLangLbl" for="languageSelect" style="display:block;margin-top:16px">Reminder language</label>
+  <select id="languageSelect" class="field" aria-label="Choose reminder language">
+    <option value="en-IN">English</option>
+    <option value="te-IN">Telugu</option>
+    <option value="hi-IN">Hindi</option>
+    <option value="kn-IN">Kannada</option>
+    <option value="mr-IN">Marathi</option>
+    <option value="ta-IN">Tamil</option>
+  </select>
+  <div class="small" id="languageHint">Voice input and spoken reminders will use this language when your browser and phone support it.</div>
+  <div class="voice-choice">
+    <button class="voice-option active" data-gender="female" id="femaleVoice"><b>♀ Female voice</b><span>Female-sounding voices installed on your device</span></button>
+    <button class="voice-option" data-gender="male" id="maleVoice"><b>♂ Male voice</b><span>Male-sounding voices installed on your device</span></button>
+  </div>
+  <label class="muted" for="voiceSelect">Choose an actual voice on your device</label>
+  <select id="voiceSelect"><option value="English Australia">English Australia (en_AU)</option><option value="English United Kingdom">English United Kingdom (en_GB)</option><option value="English India">English India (en_IN)</option><option value="English Nigeria">English Nigeria (en_NG)</option><option value="English United States">English United States (en_US)</option></select>
+  <div class="small" id="voiceAvailability" style="margin-top:7px">5 en-IN voice(s) available. Gender labels are not provided by your device, so preview the choices.</div>
+  <div class="range-line"><label>Youth-favourite voice styles</label><span id="toneLabel">Sweet Melody</span></div>
+  <div class="voice-choice" id="toneChoices">
+    <button class="voice-option active" data-tone="melody"><b>🎵 Sweet Melody</b><span>Soft, tuneful and warm</span></button>
+    <button class="voice-option" data-tone="pop"><b>✨ Pop Star Energy</b><span>Bright, lively and youthful</span></button>
+    <button class="voice-option" data-tone="dreamy"><b>🌙 Dreamy &amp; Soft</b><span>Gentle, smooth and soothing</span></button>
+  </div>
+  <div class="range-line"><label for="pitch">Pitch adjustment</label><span id="pitchValue">1.40</span></div>
+  <input id="pitch" type="range" min="0.5" max="2" step="0.05" value="1.2">
+  <div class="range-line"><label for="rate">Speaking speed</label><span id="rateValue">0.90×</span></div>
+  <input id="rate" type="range" min="0.65" max="1.5" step="0.05" value="0.88">
+  <div class="row"><button class="btn2" id="previewVoice">▶ Hear this voice</button><button class="btn2" id="resetVoice">Reset voice</button></div>
+  <div class="small" id="voiceHint" style="margin-top:9px">female voice • Sweet Melody. Tap “Hear this voice” to compare.</div>
+  <div class="small" style="margin-top:7px">These are three simple, original music-inspired styles for each voice type—not copies of any singer or actor. The female and male presets have different pitch and speed settings. The sound still depends on the voice installed on your phone.</div>
+</div>
+</div>
+<div class="card">
+<h2 id="upH">Upcoming reminders</h2><p class="muted">Reminders are stored in this browser on this device.</p>
+<div id="list"><div class="empty">No reminders saved yet.</div></div>
+<div class="warning"><b>Important phone setting</b><br>For this website demo, keep this tab open and the phone awake. If you close the tab, leave the browser, or lock the screen, Android may pause it and MEMO may miss the alert. A website cannot guarantee alerts after it is closed. Reliable screen-off or closed-app reminders need a native Android app.</div>
+</div>
+</section>
+<footer>MEMO demo • Uses your device's local date and time • Voice recognition depends on Chrome, HTTPS, microphone permission and often internet access</footer>
+</main>
+
+</body></html>
+------MultipartBoundary--UhkfF310F8YaFu7XpOEep3W5NL1qOrunueycsj9QQr----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-5500ada9-c57d-471e-9c1c-dd0f5c7c24f3@mhtml.blink
+
+@charset "utf-8";
+
+:root { --bg: #090d1d; --panel: #141e38; --panel2: #0d162b; --line: #2b3a5c; --text: #f5f7ff; --muted: #a5b1cd; --cyan: #5be4e8; --violet: #a69aff; --green: #7ee2ad; --amber: #ffd08a; }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; background: radial-gradient(circle at 75% 0%,#2a2454 0,transparent 32%),var(--bg); color: var(--text); font-family: system-ui, Arial, sans-serif; }
+
+main { max-width: 940px; margin: auto; padding: 22px 16px 50px; }
+
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+
+.brand { font-size: 22px; font-weight: 850; letter-spacing: 2px; display: flex; align-items: center; gap: 10px; }
+
+.logo { width: 40px; height: 40px; border-radius: 13px; background: linear-gradient(135deg,var(--cyan),var(--violet)); color: rgb(8, 18, 37); display: grid; place-items: center; }
+
+.chip { font-size: 11px; color: var(--muted); border: 1px solid var(--line); padding: 8px 10px; border-radius: 30px; }
+
+.hero { text-align: center; padding: 30px 8px 22px; }
+
+.eyebrow { color: var(--cyan); letter-spacing: 3px; font-size: 11px; font-weight: 800; }
+
+.hero h1 { font-size: clamp(32px, 7vw, 52px); line-height: 1.06; margin: 12px 0px; }
+
+.hero p { color: var(--muted); max-width: 620px; margin: auto; line-height: 1.6; }
+
+.clock { font-size: clamp(28px, 6vw, 40px); font-weight: 750; margin: 20px 0px 4px; font-variant-numeric: tabular-nums; }
+
+.date-now { font-size: 13px; color: var(--muted); }
+
+.grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 15px; }
+
+.card { background: linear-gradient(145deg,var(--panel),#10182d); border: 1px solid var(--line); border-radius: 21px; padding: 20px; }
+
+.card h2 { font-size: 18px; margin: 0px 0px 7px; }
+
+.muted { color: var(--muted); font-size: 13px; line-height: 1.5; }
+
+.field { width: 100%; background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 12px; color: var(--text); margin: 7px 0px 13px; color-scheme: dark; }
+
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.row > div { flex: 1 1 0%; min-width: 125px; }
+
+.btn { border: 0px; border-radius: 13px; padding: 13px 18px; font-weight: 750; cursor: pointer; background: linear-gradient(100deg,var(--cyan),#aaa0ff); color: rgb(8, 18, 37); }
+
+.btn2 { border: 1px solid var(--line); border-radius: 12px; padding: 10px 13px; background: rgb(23, 36, 64); color: var(--text); cursor: pointer; }
+
+.btn:disabled { opacity: 0.5; }
+
+.status { margin-top: 12px; padding: 12px; border-radius: 12px; background: rgb(13, 23, 45); color: var(--muted); font-size: 13px; line-height: 1.5; }
+
+.status.good { color: var(--green); }
+
+.status.warn { color: var(--amber); }
+
+.microw { display: flex; gap: 12px; align-items: center; margin-top: 16px; }
+
+.micicon { width: 54px; height: 54px; border-radius: 18px; background: rgb(36, 44, 83); display: grid; place-items: center; font-size: 26px; }
+
+.heard { color: var(--cyan); margin: 12px 0px; min-height: 22px; }
+
+.item { display: flex; justify-content: space-between; gap: 10px; padding: 13px 0px; border-bottom: 1px solid var(--line); }
+
+.item:last-child { border: 0px; }
+
+.when { color: var(--cyan); font-size: 12px; text-align: right; white-space: nowrap; }
+
+.small { font-size: 11px; color: var(--muted); }
+
+.warning { margin-top: 16px; padding: 15px; border: 1px solid rgb(113, 86, 56); background: rgb(48, 39, 25); border-radius: 15px; color: rgb(244, 215, 173); font-size: 13px; line-height: 1.6; }
+
+.empty { color: var(--muted); font-size: 13px; padding: 16px 0px; }
+
+footer { text-align: center; color: rgb(116, 131, 163); font-size: 11px; margin-top: 24px; }
+
+.voice-settings { margin-top: 16px; padding: 16px; border-radius: 16px; background: rgb(13, 23, 45); border: 1px solid var(--line); }
+
+.voice-settings h3 { margin: 0px 0px 6px; font-size: 16px; }
+
+.voice-choice { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 12px 0px; }
+
+.voice-option { padding: 12px; border-radius: 13px; border: 1px solid var(--line); background: rgb(23, 36, 64); color: var(--text); cursor: pointer; text-align: left; }
+
+.voice-option.active { border-color: var(--cyan); background: rgb(24, 51, 74); box-shadow: rgba(91, 228, 232, 0.333) 0px 0px 0px 1px; }
+
+.voice-option b { display: block; margin-bottom: 3px; }
+
+.voice-option span { font-size: 11px; color: var(--muted); }
+
+.voice-settings select, .voice-settings input[type="range"] { width: 100%; margin: 7px 0px 12px; }
+
+.voice-settings select { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 11px; padding: 11px; }
+
+.range-line { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--muted); }
+
+.live { animation: 1s ease 0s infinite normal none running pulse; }
+
+@keyframes pulse { 
+  0%, 100% { box-shadow: rgba(91, 228, 232, 0.667) 0px 0px 0px 0px; }
+  50% { box-shadow: rgba(91, 228, 232, 0) 0px 0px 0px 12px; }
+}
+
+@media (max-width: 700px) {
+  .grid { grid-template-columns: 1fr; }
+  .chip { max-width: 140px; text-align: center; }
+}
+------MultipartBoundary--UhkfF310F8YaFu7XpOEep3W5NL1qOrunueycsj9QQr------
